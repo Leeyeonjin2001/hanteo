@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>기능정의서 — 한터 팬덤 분석 AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap');
+    body { font-family: 'Pretendard', -apple-system, sans-serif; }
+    .category-card { transition: all 0.2s; }
+    .category-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .feature-row:nth-child(even) { background: #f9fafb; }
+    @media print {
+      .no-print { display: none !important; }
+      body { font-size: 11px; }
+      .category-card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- 헤더 -->
+<div class="bg-white border-b sticky top-0 z-10 no-print">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div>
+      <h1 class="text-xl font-bold text-gray-900">한터 팬덤 분석 AI — 기능정의서</h1>
+      <p class="text-xs text-gray-400 mt-0.5">데모 화면 기준 · 2026년 3월 23일</p>
+    </div>
+    <button onclick="window.print()" class="text-xs bg-gray-100 hover:bg-gray-200 text-gray-600 px-3 py-1.5 rounded-lg">🖨️ 인쇄</button>
+  </div>
+</div>
+
+<div class="max-w-6xl mx-auto px-6 py-8">
+
+  <!-- 요약 -->
+  <div class="bg-white rounded-xl border p-6 mb-8">
+    <h2 class="text-lg font-bold mb-4">📊 전체 요약</h2>
+    <div class="grid grid-cols-3 gap-4 mb-4">
+      <div class="text-center p-3 bg-blue-50 rounded-lg">
+        <div class="text-2xl font-bold text-blue-700">4</div>
+        <div class="text-xs text-blue-500 mt-1">카테고리</div>
+      </div>
+      <div class="text-center p-3 bg-green-50 rounded-lg">
+        <div class="text-2xl font-bold text-green-700">4</div>
+        <div class="text-xs text-green-500 mt-1">화면 수</div>
+      </div>
+      <div class="text-center p-3 bg-purple-50 rounded-lg">
+        <div class="text-2xl font-bold text-purple-700">16</div>
+        <div class="text-xs text-purple-500 mt-1">세부 기능</div>
+      </div>
+    </div>
+    <div class="text-xs text-gray-400">※ 본 문서는 PRD 확정본 기준으로 작성되었습니다. 더미 데이터 기반 데모용.</div>
+  </div>
+
+  <!-- 목차 -->
+  <div class="bg-white rounded-xl border p-6 mb-8 no-print">
+    <h2 class="text-sm font-bold text-gray-500 mb-3">📑 목차</h2>
+    <div class="grid grid-cols-2 gap-2 text-sm">
+      <a href="#main-dashboard" class="hover:text-blue-600 py-1">1. 메인 대시보드</a>
+      <a href="#webtoon-analysis" class="hover:text-blue-600 py-1">2. 웹툰 댓글 분석</a>
+      <a href="#streaming-tracker" class="hover:text-blue-600 py-1">3. 스트리밍 반응 추적</a>
+      <a href="#youtube-analysis" class="hover:text-blue-600 py-1">4. 유튜브 분석</a>
+    </div>
+  </div>
+
+  <!-- ─── 1. 메인 대시보드 ─── -->
+  <div id="main-dashboard" class="category-card bg-white rounded-xl border p-6 mb-6">
+    <div class="flex items-center gap-2 mb-4">
+      <span class="text-lg">📊</span>
+      <h2 class="text-lg font-bold">1. 메인 대시보드</h2>
+      <span class="text-xs text-gray-400 ml-2">main-dashboard</span>
+    </div>
+
+    <h3 class="text-sm font-semibold text-gray-600 mb-2">1-1. main-dashboard (메인 대시보드)</h3>
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="border-b text-left text-gray-500">
+          <th class="py-2 w-8">#</th>
+          <th class="py-2 w-40">기능</th>
+          <th class="py-2">설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">1</td>
+          <td class="py-2 font-medium">모듈 진입점</td>
+          <td class="py-2 text-gray-600">3개 모듈(웹툰, 스트리밍, 유튜브)로의 네비게이션 카드 표시</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">2</td>
+          <td class="py-2 font-medium">전체 요약 지표</td>
+          <td class="py-2 text-gray-600">분석 대상 콘텐츠 수, 총 댓글/반응 수, 국가 수 등 핵심 KPI 카드</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">3</td>
+          <td class="py-2 font-medium">모듈 간 네비게이션</td>
+          <td class="py-2 text-gray-600">사이드바 또는 탑 네비게이션으로 모듈 간 이동</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ─── 2. 웹툰 댓글 분석 ─── -->
+  <div id="webtoon-analysis" class="category-card bg-white rounded-xl border p-6 mb-6">
+    <div class="flex items-center gap-2 mb-4">
+      <span class="text-lg">📖</span>
+      <h2 class="text-lg font-bold">2. 웹툰 댓글 분석</h2>
+      <span class="text-xs text-gray-400 ml-2">webtoon-analysis</span>
+    </div>
+
+    <h3 class="text-sm font-semibold text-gray-600 mb-2">2-1. webtoon-analysis (웹툰 댓글 분석 대시보드)</h3>
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="border-b text-left text-gray-500">
+          <th class="py-2 w-8">#</th>
+          <th class="py-2 w-40">기능</th>
+          <th class="py-2">설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F1-1</td>
+          <td class="py-2 font-medium">시간대별 댓글량 분석</td>
+          <td class="py-2 text-gray-600">시간대(0~23시)별 댓글 수를 바 차트로 시각화. 피크 시간대 하이라이트 표시.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F1-2</td>
+          <td class="py-2 font-medium">감정 분석</td>
+          <td class="py-2 text-gray-600">댓글의 전체 감정 비율(긍정/부정/중립)을 파이 차트로 표시. 합계 100%.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F1-3</td>
+          <td class="py-2 font-medium">국가별 반응 비교</td>
+          <td class="py-2 text-gray-600">국가(한국, 일본, 미국, 태국 등)별 감정 비율을 비교 테이블/차트로 표시. 최소 4개국.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F1-4</td>
+          <td class="py-2 font-medium">회차별 감정 추이</td>
+          <td class="py-2 text-gray-600">회차(에피소드)별 감정 변화를 라인 차트로 표시. 최소 10개 회차 트렌드 라인.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ─── 3. 스트리밍 반응 추적 ─── -->
+  <div id="streaming-tracker" class="category-card bg-white rounded-xl border p-6 mb-6">
+    <div class="flex items-center gap-2 mb-4">
+      <span class="text-lg">🎬</span>
+      <h2 class="text-lg font-bold">3. 스트리밍 반응 추적</h2>
+      <span class="text-xs text-gray-400 ml-2">streaming-tracker</span>
+    </div>
+
+    <h3 class="text-sm font-semibold text-gray-600 mb-2">3-1. streaming-tracker (스트리밍 반응 추적 대시보드)</h3>
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="border-b text-left text-gray-500">
+          <th class="py-2 w-8">#</th>
+          <th class="py-2 w-40">기능</th>
+          <th class="py-2">설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F2-1</td>
+          <td class="py-2 font-medium">타임라인 반응 그래프</td>
+          <td class="py-2 text-gray-600">스트리밍 영상의 시간축을 따라 초당 채팅 수(반응 밀도)를 그래프로 표시. 반응 피크 시각적 구분.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F2-2</td>
+          <td class="py-2 font-medium">핫 모먼트 자동 감지</td>
+          <td class="py-2 text-gray-600">반응 급증 구간을 자동 감지하여 카드형으로 표시. 최소 3개 이상.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F2-3</td>
+          <td class="py-2 font-medium">핫 모먼트 국가별 반응</td>
+          <td class="py-2 text-gray-600">각 핫 모먼트에서 어느 국가의 반응이 높았는지 비율 표시.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F2-4</td>
+          <td class="py-2 font-medium">상황 태깅</td>
+          <td class="py-2 text-gray-600">핫 모먼트에 상황 설명 표시 (예: "아티스트 A가 빵을 먹은 순간"). 더미 데이터 기반.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ─── 4. 유튜브 분석 ─── -->
+  <div id="youtube-analysis" class="category-card bg-white rounded-xl border p-6 mb-6">
+    <div class="flex items-center gap-2 mb-4">
+      <span class="text-lg">🎥</span>
+      <h2 class="text-lg font-bold">4. 유튜브 분석</h2>
+      <span class="text-xs text-gray-400 ml-2">youtube-analysis</span>
+    </div>
+
+    <h3 class="text-sm font-semibold text-gray-600 mb-2">4-1. youtube-analysis (유튜브 콘텐츠 분석 대시보드)</h3>
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="border-b text-left text-gray-500">
+          <th class="py-2 w-8">#</th>
+          <th class="py-2 w-40">기능</th>
+          <th class="py-2">설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F3-1</td>
+          <td class="py-2 font-medium">URL 기반 분석 입력</td>
+          <td class="py-2 text-gray-600">유튜브 URL 입력 필드 → 입력 시 해당 영상의 분석 결과 화면으로 전환.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F3-2</td>
+          <td class="py-2 font-medium">영상 구간별 반응 히트맵</td>
+          <td class="py-2 text-gray-600">영상 내 구간별로 댓글/반응이 집중된 부분을 히트맵으로 표시. 고반응 구간 색상 구분.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F3-3</td>
+          <td class="py-2 font-medium">기본 지표 대시보드</td>
+          <td class="py-2 text-gray-600">조회수 대비 참여율, 댓글 감정 분석, 좋아요/싫어요 비율 등 최소 4개 지표 카드/차트.</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">F3-4</td>
+          <td class="py-2 font-medium">콘텐츠 클러스터링</td>
+          <td class="py-2 text-gray-600">비슷한 반응 패턴 영상끼리 그룹핑하여 버블 차트로 시각화. 최소 3개 클러스터.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ─── 공통 기능 ─── -->
+  <div class="category-card bg-white rounded-xl border p-6 mb-6">
+    <div class="flex items-center gap-2 mb-4">
+      <span class="text-lg">⚙️</span>
+      <h2 class="text-lg font-bold">공통 기능</h2>
+    </div>
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="border-b text-left text-gray-500">
+          <th class="py-2 w-8">#</th>
+          <th class="py-2 w-40">기능</th>
+          <th class="py-2">설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">C-1</td>
+          <td class="py-2 font-medium">모듈 간 네비게이션</td>
+          <td class="py-2 text-gray-600">사이드바 또는 탑 네비게이션으로 3개 모듈 + 메인 대시보드 간 이동</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">C-2</td>
+          <td class="py-2 font-medium">작품 선택</td>
+          <td class="py-2 text-gray-600">웹툰 모듈에서 "나 혼자만 레벨업" / "신의 탑" 간 전환 가능</td>
+        </tr>
+        <tr class="feature-row border-b">
+          <td class="py-2 text-gray-400">C-3</td>
+          <td class="py-2 font-medium">차트 렌더링</td>
+          <td class="py-2 text-gray-600">Recharts/D3.js 기반 차트가 더미 데이터와 함께 정상 렌더링</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

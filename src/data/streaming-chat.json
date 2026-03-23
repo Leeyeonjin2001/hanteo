@@ -1,0 +1,2583 @@
+{
+  "streamInfo": {
+    "title": "K-POP 아이돌 팬미팅 라이브",
+    "artist": "STAYC",
+    "date": "2026-03-15",
+    "duration": 60,
+    "totalViewers": 185000
+  },
+  "chatData": [
+    {
+      "minute": 0,
+      "chatCount": 250,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.72,
+      "viewers": 128827,
+      "viewersByCountry": {
+        "KR": 50521,
+        "JP": 29049,
+        "US": 22734,
+        "TH": 18945,
+        "CN": 7578
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1991,
+          "exit": 1754
+        },
+        "JP": {
+          "entry": 875,
+          "exit": 1022
+        },
+        "US": {
+          "entry": 922,
+          "exit": 657
+        },
+        "TH": {
+          "entry": 784,
+          "exit": 656
+        },
+        "CN": {
+          "entry": 240,
+          "exit": 247
+        }
+      }
+    },
+    {
+      "minute": 1,
+      "chatCount": 280,
+      "countries": {
+        "KR": 38,
+        "JP": 27,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.74,
+      "viewers": 133552,
+      "viewersByCountry": {
+        "KR": 47350,
+        "JP": 35209,
+        "US": 23068,
+        "TH": 21854,
+        "CN": 6071
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2127,
+          "exit": 1632
+        },
+        "JP": {
+          "entry": 1009,
+          "exit": 1141
+        },
+        "US": {
+          "entry": 583,
+          "exit": 461
+        },
+        "TH": {
+          "entry": 786,
+          "exit": 839
+        },
+        "CN": {
+          "entry": 219,
+          "exit": 164
+        }
+      }
+    },
+    {
+      "minute": 2,
+      "chatCount": 310,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.76,
+      "viewers": 129228,
+      "viewersByCountry": {
+        "KR": 50768,
+        "JP": 25384,
+        "US": 24230,
+        "TH": 20769,
+        "CN": 8077
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1319,
+          "exit": 1738
+        },
+        "JP": {
+          "entry": 639,
+          "exit": 880
+        },
+        "US": {
+          "entry": 1145,
+          "exit": 670
+        },
+        "TH": {
+          "entry": 817,
+          "exit": 725
+        },
+        "CN": {
+          "entry": 187,
+          "exit": 270
+        }
+      }
+    },
+    {
+      "minute": 3,
+      "chatCount": 340,
+      "countries": {
+        "KR": 39,
+        "JP": 26,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.73,
+      "viewers": 129262,
+      "viewersByCountry": {
+        "KR": 50959,
+        "JP": 29830,
+        "US": 22372,
+        "TH": 18644,
+        "CN": 7457
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1050,
+          "exit": 1473
+        },
+        "JP": {
+          "entry": 1161,
+          "exit": 680
+        },
+        "US": {
+          "entry": 824,
+          "exit": 744
+        },
+        "TH": {
+          "entry": 699,
+          "exit": 431
+        },
+        "CN": {
+          "entry": 287,
+          "exit": 216
+        }
+      }
+    },
+    {
+      "minute": 4,
+      "chatCount": 290,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.71,
+      "viewers": 138695,
+      "viewersByCountry": {
+        "KR": 52836,
+        "JP": 33023,
+        "US": 22455,
+        "TH": 21135,
+        "CN": 9246
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2434,
+          "exit": 1948
+        },
+        "JP": {
+          "entry": 1280,
+          "exit": 677
+        },
+        "US": {
+          "entry": 547,
+          "exit": 558
+        },
+        "TH": {
+          "entry": 873,
+          "exit": 561
+        },
+        "CN": {
+          "entry": 397,
+          "exit": 345
+        }
+      }
+    },
+    {
+      "minute": 5,
+      "chatCount": 320,
+      "countries": {
+        "KR": 37,
+        "JP": 28,
+        "US": 21,
+        "TH": 14
+      },
+      "avgSentiment": 0.75,
+      "viewers": 123821,
+      "viewersByCountry": {
+        "KR": 42052,
+        "JP": 30371,
+        "US": 26867,
+        "TH": 16354,
+        "CN": 8177
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1245,
+          "exit": 1440
+        },
+        "JP": {
+          "entry": 727,
+          "exit": 663
+        },
+        "US": {
+          "entry": 782,
+          "exit": 674
+        },
+        "TH": {
+          "entry": 380,
+          "exit": 626
+        },
+        "CN": {
+          "entry": 227,
+          "exit": 177
+        }
+      }
+    },
+    {
+      "minute": 6,
+      "chatCount": 350,
+      "countries": {
+        "KR": 43,
+        "JP": 22,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.77,
+      "viewers": 140378,
+      "viewersByCountry": {
+        "KR": 57725,
+        "JP": 27551,
+        "US": 24927,
+        "TH": 24927,
+        "CN": 5248
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1176,
+          "exit": 1940
+        },
+        "JP": {
+          "entry": 1036,
+          "exit": 639
+        },
+        "US": {
+          "entry": 1038,
+          "exit": 737
+        },
+        "TH": {
+          "entry": 715,
+          "exit": 724
+        },
+        "CN": {
+          "entry": 118,
+          "exit": 130
+        }
+      }
+    },
+    {
+      "minute": 7,
+      "chatCount": 480,
+      "countries": {
+        "KR": 44,
+        "JP": 21,
+        "US": 16,
+        "TH": 19
+      },
+      "avgSentiment": 0.8,
+      "viewers": 159416,
+      "viewersByCountry": {
+        "KR": 67205,
+        "JP": 32821,
+        "US": 25006,
+        "TH": 28132,
+        "CN": 6252
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2682,
+          "exit": 2349
+        },
+        "JP": {
+          "entry": 1094,
+          "exit": 977
+        },
+        "US": {
+          "entry": 570,
+          "exit": 501
+        },
+        "TH": {
+          "entry": 1003,
+          "exit": 741
+        },
+        "CN": {
+          "entry": 160,
+          "exit": 248
+        }
+      }
+    },
+    {
+      "minute": 8,
+      "chatCount": 1500,
+      "countries": {
+        "KR": 45,
+        "JP": 20,
+        "US": 15,
+        "TH": 20
+      },
+      "avgSentiment": 0.85,
+      "viewers": 192513,
+      "viewersByCountry": {
+        "KR": 83543,
+        "JP": 32691,
+        "US": 30875,
+        "TH": 38139,
+        "CN": 7265
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 8337,
+          "exit": 1326
+        },
+        "JP": {
+          "entry": 3365,
+          "exit": 550
+        },
+        "US": {
+          "entry": 2734,
+          "exit": 340
+        },
+        "TH": {
+          "entry": 4196,
+          "exit": 1094
+        },
+        "CN": {
+          "entry": 714,
+          "exit": 85
+        }
+      }
+    },
+    {
+      "minute": 9,
+      "chatCount": 820,
+      "countries": {
+        "KR": 43,
+        "JP": 22,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.82,
+      "viewers": 153383,
+      "viewersByCountry": {
+        "KR": 62265,
+        "JP": 33410,
+        "US": 28854,
+        "TH": 24298,
+        "CN": 4556
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 3363,
+          "exit": 2861
+        },
+        "JP": {
+          "entry": 1013,
+          "exit": 2203
+        },
+        "US": {
+          "entry": 1352,
+          "exit": 2010
+        },
+        "TH": {
+          "entry": 1029,
+          "exit": 1581
+        },
+        "CN": {
+          "entry": 184,
+          "exit": 193
+        }
+      }
+    },
+    {
+      "minute": 10,
+      "chatCount": 450,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.76,
+      "viewers": 138458,
+      "viewersByCountry": {
+        "KR": 49999,
+        "JP": 32051,
+        "US": 25640,
+        "TH": 21794,
+        "CN": 8974
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2467,
+          "exit": 1230
+        },
+        "JP": {
+          "entry": 1512,
+          "exit": 1191
+        },
+        "US": {
+          "entry": 915,
+          "exit": 758
+        },
+        "TH": {
+          "entry": 864,
+          "exit": 586
+        },
+        "CN": {
+          "entry": 376,
+          "exit": 296
+        }
+      }
+    },
+    {
+      "minute": 11,
+      "chatCount": 380,
+      "countries": {
+        "KR": 38,
+        "JP": 26,
+        "US": 20,
+        "TH": 16
+      },
+      "avgSentiment": 0.74,
+      "viewers": 141083,
+      "viewersByCountry": {
+        "KR": 47028,
+        "JP": 34318,
+        "US": 27962,
+        "TH": 22878,
+        "CN": 8897
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 975,
+          "exit": 991
+        },
+        "JP": {
+          "entry": 899,
+          "exit": 1316
+        },
+        "US": {
+          "entry": 919,
+          "exit": 803
+        },
+        "TH": {
+          "entry": 594,
+          "exit": 746
+        },
+        "CN": {
+          "entry": 402,
+          "exit": 233
+        }
+      }
+    },
+    {
+      "minute": 12,
+      "chatCount": 330,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.73,
+      "viewers": 145965,
+      "viewersByCountry": {
+        "KR": 52710,
+        "JP": 33788,
+        "US": 22976,
+        "TH": 25679,
+        "CN": 10812
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2495,
+          "exit": 2025
+        },
+        "JP": {
+          "entry": 946,
+          "exit": 769
+        },
+        "US": {
+          "entry": 930,
+          "exit": 815
+        },
+        "TH": {
+          "entry": 1049,
+          "exit": 854
+        },
+        "CN": {
+          "entry": 532,
+          "exit": 392
+        }
+      }
+    },
+    {
+      "minute": 13,
+      "chatCount": 300,
+      "countries": {
+        "KR": 39,
+        "JP": 27,
+        "US": 19,
+        "TH": 15
+      },
+      "avgSentiment": 0.72,
+      "viewers": 153224,
+      "viewersByCountry": {
+        "KR": 57635,
+        "JP": 40766,
+        "US": 26709,
+        "TH": 19680,
+        "CN": 8434
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1893,
+          "exit": 1846
+        },
+        "JP": {
+          "entry": 1100,
+          "exit": 1359
+        },
+        "US": {
+          "entry": 604,
+          "exit": 738
+        },
+        "TH": {
+          "entry": 421,
+          "exit": 599
+        },
+        "CN": {
+          "entry": 243,
+          "exit": 246
+        }
+      }
+    },
+    {
+      "minute": 14,
+      "chatCount": 280,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.71,
+      "viewers": 156093,
+      "viewersByCountry": {
+        "KR": 63010,
+        "JP": 31505,
+        "US": 28641,
+        "TH": 22913,
+        "CN": 10024
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2801,
+          "exit": 1740
+        },
+        "JP": {
+          "entry": 1066,
+          "exit": 689
+        },
+        "US": {
+          "entry": 1073,
+          "exit": 631
+        },
+        "TH": {
+          "entry": 751,
+          "exit": 564
+        },
+        "CN": {
+          "entry": 215,
+          "exit": 327
+        }
+      }
+    },
+    {
+      "minute": 15,
+      "chatCount": 310,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.73,
+      "viewers": 157295,
+      "viewersByCountry": {
+        "KR": 57873,
+        "JP": 35614,
+        "US": 29678,
+        "TH": 22259,
+        "CN": 11871
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2715,
+          "exit": 1983
+        },
+        "JP": {
+          "entry": 1348,
+          "exit": 1000
+        },
+        "US": {
+          "entry": 1143,
+          "exit": 938
+        },
+        "TH": {
+          "entry": 736,
+          "exit": 800
+        },
+        "CN": {
+          "entry": 492,
+          "exit": 272
+        }
+      }
+    },
+    {
+      "minute": 16,
+      "chatCount": 290,
+      "countries": {
+        "KR": 37,
+        "JP": 28,
+        "US": 21,
+        "TH": 14
+      },
+      "avgSentiment": 0.72,
+      "viewers": 143112,
+      "viewersByCountry": {
+        "KR": 49539,
+        "JP": 38530,
+        "US": 26145,
+        "TH": 17889,
+        "CN": 11009
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1705,
+          "exit": 1093
+        },
+        "JP": {
+          "entry": 1429,
+          "exit": 1502
+        },
+        "US": {
+          "entry": 1037,
+          "exit": 1041
+        },
+        "TH": {
+          "entry": 410,
+          "exit": 517
+        },
+        "CN": {
+          "entry": 490,
+          "exit": 337
+        }
+      }
+    },
+    {
+      "minute": 17,
+      "chatCount": 340,
+      "countries": {
+        "KR": 43,
+        "JP": 22,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.74,
+      "viewers": 153177,
+      "viewersByCountry": {
+        "KR": 61571,
+        "JP": 34540,
+        "US": 22526,
+        "TH": 25530,
+        "CN": 9010
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1842,
+          "exit": 1515
+        },
+        "JP": {
+          "entry": 1104,
+          "exit": 1290
+        },
+        "US": {
+          "entry": 541,
+          "exit": 509
+        },
+        "TH": {
+          "entry": 1049,
+          "exit": 887
+        },
+        "CN": {
+          "entry": 332,
+          "exit": 293
+        }
+      }
+    },
+    {
+      "minute": 18,
+      "chatCount": 360,
+      "countries": {
+        "KR": 38,
+        "JP": 26,
+        "US": 20,
+        "TH": 16
+      },
+      "avgSentiment": 0.75,
+      "viewers": 155516,
+      "viewersByCountry": {
+        "KR": 52790,
+        "JP": 38522,
+        "US": 29962,
+        "TH": 24255,
+        "CN": 9987
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1472,
+          "exit": 1826
+        },
+        "JP": {
+          "entry": 1886,
+          "exit": 1132
+        },
+        "US": {
+          "entry": 674,
+          "exit": 770
+        },
+        "TH": {
+          "entry": 1143,
+          "exit": 560
+        },
+        "CN": {
+          "entry": 426,
+          "exit": 391
+        }
+      }
+    },
+    {
+      "minute": 19,
+      "chatCount": 400,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.77,
+      "viewers": 153921,
+      "viewersByCountry": {
+        "KR": 59858,
+        "JP": 37055,
+        "US": 28504,
+        "TH": 22803,
+        "CN": 5701
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1941,
+          "exit": 2373
+        },
+        "JP": {
+          "entry": 1523,
+          "exit": 1441
+        },
+        "US": {
+          "entry": 856,
+          "exit": 1121
+        },
+        "TH": {
+          "entry": 1087,
+          "exit": 663
+        },
+        "CN": {
+          "entry": 167,
+          "exit": 155
+        }
+      }
+    },
+    {
+      "minute": 20,
+      "chatCount": 450,
+      "countries": {
+        "KR": 36,
+        "JP": 29,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.79,
+      "viewers": 158058,
+      "viewersByCountry": {
+        "KR": 55103,
+        "JP": 44952,
+        "US": 31902,
+        "TH": 20301,
+        "CN": 5800
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1162,
+          "exit": 1189
+        },
+        "JP": {
+          "entry": 1781,
+          "exit": 1390
+        },
+        "US": {
+          "entry": 883,
+          "exit": 887
+        },
+        "TH": {
+          "entry": 882,
+          "exit": 608
+        },
+        "CN": {
+          "entry": 261,
+          "exit": 123
+        }
+      }
+    },
+    {
+      "minute": 21,
+      "chatCount": 680,
+      "countries": {
+        "KR": 33,
+        "JP": 32,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.84,
+      "viewers": 157312,
+      "viewersByCountry": {
+        "KR": 49987,
+        "JP": 49987,
+        "US": 30874,
+        "TH": 22053,
+        "CN": 4411
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1310,
+          "exit": 1253
+        },
+        "JP": {
+          "entry": 1963,
+          "exit": 1977
+        },
+        "US": {
+          "entry": 1270,
+          "exit": 627
+        },
+        "TH": {
+          "entry": 544,
+          "exit": 611
+        },
+        "CN": {
+          "entry": 165,
+          "exit": 93
+        }
+      }
+    },
+    {
+      "minute": 22,
+      "chatCount": 2200,
+      "countries": {
+        "KR": 30,
+        "JP": 35,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.92,
+      "viewers": 191658,
+      "viewersByCountry": {
+        "KR": 55527,
+        "JP": 64483,
+        "US": 35824,
+        "TH": 23286,
+        "CN": 12538
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 8080,
+          "exit": 1201
+        },
+        "JP": {
+          "entry": 6195,
+          "exit": 885
+        },
+        "US": {
+          "entry": 3403,
+          "exit": 963
+        },
+        "TH": {
+          "entry": 3058,
+          "exit": 541
+        },
+        "CN": {
+          "entry": 1293,
+          "exit": 357
+        }
+      }
+    },
+    {
+      "minute": 23,
+      "chatCount": 1100,
+      "countries": {
+        "KR": 32,
+        "JP": 33,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.88,
+      "viewers": 167530,
+      "viewersByCountry": {
+        "KR": 46536,
+        "JP": 54292,
+        "US": 26370,
+        "TH": 27922,
+        "CN": 12410
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1790,
+          "exit": 1966
+        },
+        "JP": {
+          "entry": 2939,
+          "exit": 3263
+        },
+        "US": {
+          "entry": 927,
+          "exit": 1525
+        },
+        "TH": {
+          "entry": 1183,
+          "exit": 1804
+        },
+        "CN": {
+          "entry": 623,
+          "exit": 620
+        }
+      }
+    },
+    {
+      "minute": 24,
+      "chatCount": 520,
+      "countries": {
+        "KR": 35,
+        "JP": 30,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.8,
+      "viewers": 149665,
+      "viewersByCountry": {
+        "KR": 49404,
+        "JP": 45045,
+        "US": 26155,
+        "TH": 24702,
+        "CN": 4359
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1148,
+          "exit": 1060
+        },
+        "JP": {
+          "entry": 1309,
+          "exit": 1415
+        },
+        "US": {
+          "entry": 752,
+          "exit": 825
+        },
+        "TH": {
+          "entry": 1222,
+          "exit": 928
+        },
+        "CN": {
+          "entry": 184,
+          "exit": 155
+        }
+      }
+    },
+    {
+      "minute": 25,
+      "chatCount": 380,
+      "countries": {
+        "KR": 39,
+        "JP": 26,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.75,
+      "viewers": 148175,
+      "viewersByCountry": {
+        "KR": 58108,
+        "JP": 39223,
+        "US": 27601,
+        "TH": 18885,
+        "CN": 4358
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2239,
+          "exit": 1184
+        },
+        "JP": {
+          "entry": 1916,
+          "exit": 1155
+        },
+        "US": {
+          "entry": 1248,
+          "exit": 641
+        },
+        "TH": {
+          "entry": 641,
+          "exit": 624
+        },
+        "CN": {
+          "entry": 163,
+          "exit": 113
+        }
+      }
+    },
+    {
+      "minute": 26,
+      "chatCount": 330,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.73,
+      "viewers": 171596,
+      "viewersByCountry": {
+        "KR": 63382,
+        "JP": 41740,
+        "US": 32464,
+        "TH": 24735,
+        "CN": 9275
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1507,
+          "exit": 1567
+        },
+        "JP": {
+          "entry": 1797,
+          "exit": 951
+        },
+        "US": {
+          "entry": 1568,
+          "exit": 1165
+        },
+        "TH": {
+          "entry": 512,
+          "exit": 956
+        },
+        "CN": {
+          "entry": 430,
+          "exit": 249
+        }
+      }
+    },
+    {
+      "minute": 27,
+      "chatCount": 310,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.72,
+      "viewers": 165101,
+      "viewersByCountry": {
+        "KR": 66349,
+        "JP": 33946,
+        "US": 30860,
+        "TH": 23145,
+        "CN": 10801
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1842,
+          "exit": 1698
+        },
+        "JP": {
+          "entry": 784,
+          "exit": 1031
+        },
+        "US": {
+          "entry": 1147,
+          "exit": 1004
+        },
+        "TH": {
+          "entry": 634,
+          "exit": 899
+        },
+        "CN": {
+          "entry": 478,
+          "exit": 364
+        }
+      }
+    },
+    {
+      "minute": 28,
+      "chatCount": 290,
+      "countries": {
+        "KR": 38,
+        "JP": 27,
+        "US": 21,
+        "TH": 14
+      },
+      "avgSentiment": 0.71,
+      "viewers": 187000,
+      "viewersByCountry": {
+        "KR": 63447,
+        "JP": 46750,
+        "US": 36732,
+        "TH": 26714,
+        "CN": 13357
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1989,
+          "exit": 1931
+        },
+        "JP": {
+          "entry": 2074,
+          "exit": 1328
+        },
+        "US": {
+          "entry": 1315,
+          "exit": 784
+        },
+        "TH": {
+          "entry": 836,
+          "exit": 688
+        },
+        "CN": {
+          "entry": 435,
+          "exit": 432
+        }
+      }
+    },
+    {
+      "minute": 29,
+      "chatCount": 350,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.74,
+      "viewers": 154098,
+      "viewersByCountry": {
+        "KR": 61029,
+        "JP": 38143,
+        "US": 22886,
+        "TH": 27463,
+        "CN": 4577
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1534,
+          "exit": 1580
+        },
+        "JP": {
+          "entry": 791,
+          "exit": 1128
+        },
+        "US": {
+          "entry": 763,
+          "exit": 497
+        },
+        "TH": {
+          "entry": 979,
+          "exit": 934
+        },
+        "CN": {
+          "entry": 117,
+          "exit": 131
+        }
+      }
+    },
+    {
+      "minute": 30,
+      "chatCount": 320,
+      "countries": {
+        "KR": 39,
+        "JP": 26,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.73,
+      "viewers": 170989,
+      "viewersByCountry": {
+        "KR": 62477,
+        "JP": 42747,
+        "US": 29594,
+        "TH": 24662,
+        "CN": 11509
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2707,
+          "exit": 2161
+        },
+        "JP": {
+          "entry": 1029,
+          "exit": 1302
+        },
+        "US": {
+          "entry": 1144,
+          "exit": 642
+        },
+        "TH": {
+          "entry": 1160,
+          "exit": 726
+        },
+        "CN": {
+          "entry": 430,
+          "exit": 231
+        }
+      }
+    },
+    {
+      "minute": 31,
+      "chatCount": 370,
+      "countries": {
+        "KR": 43,
+        "JP": 22,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.75,
+      "viewers": 182763,
+      "viewersByCountry": {
+        "KR": 74093,
+        "JP": 37870,
+        "US": 29637,
+        "TH": 27991,
+        "CN": 13172
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2284,
+          "exit": 1487
+        },
+        "JP": {
+          "entry": 1646,
+          "exit": 1412
+        },
+        "US": {
+          "entry": 917,
+          "exit": 959
+        },
+        "TH": {
+          "entry": 982,
+          "exit": 994
+        },
+        "CN": {
+          "entry": 574,
+          "exit": 460
+        }
+      }
+    },
+    {
+      "minute": 32,
+      "chatCount": 400,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.76,
+      "viewers": 167030,
+      "viewersByCountry": {
+        "KR": 60449,
+        "JP": 42951,
+        "US": 31815,
+        "TH": 23861,
+        "CN": 7954
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2122,
+          "exit": 1227
+        },
+        "JP": {
+          "entry": 2064,
+          "exit": 1653
+        },
+        "US": {
+          "entry": 690,
+          "exit": 1000
+        },
+        "TH": {
+          "entry": 826,
+          "exit": 592
+        },
+        "CN": {
+          "entry": 270,
+          "exit": 176
+        }
+      }
+    },
+    {
+      "minute": 33,
+      "chatCount": 480,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.78,
+      "viewers": 159287,
+      "viewersByCountry": {
+        "KR": 61035,
+        "JP": 35728,
+        "US": 29773,
+        "TH": 22330,
+        "CN": 10421
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1762,
+          "exit": 1223
+        },
+        "JP": {
+          "entry": 871,
+          "exit": 1260
+        },
+        "US": {
+          "entry": 1105,
+          "exit": 822
+        },
+        "TH": {
+          "entry": 921,
+          "exit": 593
+        },
+        "CN": {
+          "entry": 214,
+          "exit": 305
+        }
+      }
+    },
+    {
+      "minute": 34,
+      "chatCount": 750,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.8,
+      "viewers": 170397,
+      "viewersByCountry": {
+        "KR": 62531,
+        "JP": 40645,
+        "US": 32829,
+        "TH": 25012,
+        "CN": 9380
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1762,
+          "exit": 2310
+        },
+        "JP": {
+          "entry": 1069,
+          "exit": 1300
+        },
+        "US": {
+          "entry": 1616,
+          "exit": 701
+        },
+        "TH": {
+          "entry": 533,
+          "exit": 534
+        },
+        "CN": {
+          "entry": 201,
+          "exit": 267
+        }
+      }
+    },
+    {
+      "minute": 35,
+      "chatCount": 1800,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.78,
+      "viewers": 179179,
+      "viewersByCountry": {
+        "KR": 72736,
+        "JP": 40803,
+        "US": 31933,
+        "TH": 23063,
+        "CN": 10644
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 10152,
+          "exit": 789
+        },
+        "JP": {
+          "entry": 4077,
+          "exit": 606
+        },
+        "US": {
+          "entry": 2682,
+          "exit": 394
+        },
+        "TH": {
+          "entry": 3211,
+          "exit": 585
+        },
+        "CN": {
+          "entry": 1388,
+          "exit": 199
+        }
+      }
+    },
+    {
+      "minute": 36,
+      "chatCount": 900,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.76,
+      "viewers": 182777,
+      "viewersByCountry": {
+        "KR": 71449,
+        "JP": 43202,
+        "US": 28247,
+        "TH": 29909,
+        "CN": 9970
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2683,
+          "exit": 4311
+        },
+        "JP": {
+          "entry": 1482,
+          "exit": 2084
+        },
+        "US": {
+          "entry": 1674,
+          "exit": 1348
+        },
+        "TH": {
+          "entry": 1025,
+          "exit": 1208
+        },
+        "CN": {
+          "entry": 572,
+          "exit": 546
+        }
+      }
+    },
+    {
+      "minute": 37,
+      "chatCount": 450,
+      "countries": {
+        "KR": 39,
+        "JP": 26,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.74,
+      "viewers": 157647,
+      "viewersByCountry": {
+        "KR": 57752,
+        "JP": 39022,
+        "US": 28095,
+        "TH": 26535,
+        "CN": 6243
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2408,
+          "exit": 2287
+        },
+        "JP": {
+          "entry": 1793,
+          "exit": 1436
+        },
+        "US": {
+          "entry": 1392,
+          "exit": 710
+        },
+        "TH": {
+          "entry": 615,
+          "exit": 692
+        },
+        "CN": {
+          "entry": 244,
+          "exit": 142
+        }
+      }
+    },
+    {
+      "minute": 38,
+      "chatCount": 350,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.73,
+      "viewers": 171211,
+      "viewersByCountry": {
+        "KR": 66854,
+        "JP": 39134,
+        "US": 30981,
+        "TH": 27720,
+        "CN": 6522
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1917,
+          "exit": 1621
+        },
+        "JP": {
+          "entry": 1234,
+          "exit": 1443
+        },
+        "US": {
+          "entry": 1097,
+          "exit": 798
+        },
+        "TH": {
+          "entry": 581,
+          "exit": 639
+        },
+        "CN": {
+          "entry": 212,
+          "exit": 221
+        }
+      }
+    },
+    {
+      "minute": 39,
+      "chatCount": 310,
+      "countries": {
+        "KR": 38,
+        "JP": 27,
+        "US": 21,
+        "TH": 14
+      },
+      "avgSentiment": 0.72,
+      "viewers": 163707,
+      "viewersByCountry": {
+        "KR": 60076,
+        "JP": 43555,
+        "US": 31540,
+        "TH": 18023,
+        "CN": 10513
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1427,
+          "exit": 1826
+        },
+        "JP": {
+          "entry": 2135,
+          "exit": 1208
+        },
+        "US": {
+          "entry": 1481,
+          "exit": 1150
+        },
+        "TH": {
+          "entry": 620,
+          "exit": 690
+        },
+        "CN": {
+          "entry": 230,
+          "exit": 302
+        }
+      }
+    },
+    {
+      "minute": 40,
+      "chatCount": 290,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.71,
+      "viewers": 152315,
+      "viewersByCountry": {
+        "KR": 61831,
+        "JP": 33178,
+        "US": 25637,
+        "TH": 25637,
+        "CN": 6032
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2816,
+          "exit": 2464
+        },
+        "JP": {
+          "entry": 1570,
+          "exit": 853
+        },
+        "US": {
+          "entry": 710,
+          "exit": 969
+        },
+        "TH": {
+          "entry": 1029,
+          "exit": 739
+        },
+        "CN": {
+          "entry": 126,
+          "exit": 151
+        }
+      }
+    },
+    {
+      "minute": 41,
+      "chatCount": 330,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.73,
+      "viewers": 162896,
+      "viewersByCountry": {
+        "KR": 62418,
+        "JP": 35015,
+        "US": 30448,
+        "TH": 22836,
+        "CN": 12179
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1347,
+          "exit": 2415
+        },
+        "JP": {
+          "entry": 1438,
+          "exit": 862
+        },
+        "US": {
+          "entry": 922,
+          "exit": 803
+        },
+        "TH": {
+          "entry": 878,
+          "exit": 902
+        },
+        "CN": {
+          "entry": 586,
+          "exit": 330
+        }
+      }
+    },
+    {
+      "minute": 42,
+      "chatCount": 360,
+      "countries": {
+        "KR": 37,
+        "JP": 28,
+        "US": 20,
+        "TH": 15
+      },
+      "avgSentiment": 0.74,
+      "viewers": 154069,
+      "viewersByCountry": {
+        "KR": 56156,
+        "JP": 37437,
+        "US": 27358,
+        "TH": 21599,
+        "CN": 11519
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1772,
+          "exit": 1932
+        },
+        "JP": {
+          "entry": 1464,
+          "exit": 878
+        },
+        "US": {
+          "entry": 683,
+          "exit": 665
+        },
+        "TH": {
+          "entry": 880,
+          "exit": 726
+        },
+        "CN": {
+          "entry": 466,
+          "exit": 450
+        }
+      }
+    },
+    {
+      "minute": 43,
+      "chatCount": 500,
+      "countries": {
+        "KR": 30,
+        "JP": 28,
+        "US": 23,
+        "TH": 19
+      },
+      "avgSentiment": 0.79,
+      "viewers": 160737,
+      "viewersByCountry": {
+        "KR": 45492,
+        "JP": 42459,
+        "US": 36393,
+        "TH": 27295,
+        "CN": 9098
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1089,
+          "exit": 1195
+        },
+        "JP": {
+          "entry": 1648,
+          "exit": 1662
+        },
+        "US": {
+          "entry": 857,
+          "exit": 1334
+        },
+        "TH": {
+          "entry": 1031,
+          "exit": 750
+        },
+        "CN": {
+          "entry": 434,
+          "exit": 222
+        }
+      }
+    },
+    {
+      "minute": 44,
+      "chatCount": 850,
+      "countries": {
+        "KR": 27,
+        "JP": 29,
+        "US": 24,
+        "TH": 20
+      },
+      "avgSentiment": 0.86,
+      "viewers": 167546,
+      "viewersByCountry": {
+        "KR": 45838,
+        "JP": 45838,
+        "US": 37935,
+        "TH": 30032,
+        "CN": 7903
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1085,
+          "exit": 1677
+        },
+        "JP": {
+          "entry": 1837,
+          "exit": 1351
+        },
+        "US": {
+          "entry": 1245,
+          "exit": 1489
+        },
+        "TH": {
+          "entry": 812,
+          "exit": 654
+        },
+        "CN": {
+          "entry": 209,
+          "exit": 234
+        }
+      }
+    },
+    {
+      "minute": 45,
+      "chatCount": 2500,
+      "countries": {
+        "KR": 25,
+        "JP": 30,
+        "US": 25,
+        "TH": 20
+      },
+      "avgSentiment": 0.95,
+      "viewers": 191936,
+      "viewersByCountry": {
+        "KR": 42043,
+        "JP": 53011,
+        "US": 45699,
+        "TH": 40215,
+        "CN": 10968
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 6274,
+          "exit": 777
+        },
+        "JP": {
+          "entry": 6317,
+          "exit": 670
+        },
+        "US": {
+          "entry": 4344,
+          "exit": 573
+        },
+        "TH": {
+          "entry": 4158,
+          "exit": 574
+        },
+        "CN": {
+          "entry": 1353,
+          "exit": 282
+        }
+      }
+    },
+    {
+      "minute": 46,
+      "chatCount": 1300,
+      "countries": {
+        "KR": 28,
+        "JP": 29,
+        "US": 24,
+        "TH": 19
+      },
+      "avgSentiment": 0.91,
+      "viewers": 171620,
+      "viewersByCountry": {
+        "KR": 45245,
+        "JP": 43685,
+        "US": 40565,
+        "TH": 31204,
+        "CN": 10921
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1765,
+          "exit": 2360
+        },
+        "JP": {
+          "entry": 2297,
+          "exit": 1759
+        },
+        "US": {
+          "entry": 2394,
+          "exit": 1704
+        },
+        "TH": {
+          "entry": 1224,
+          "exit": 1969
+        },
+        "CN": {
+          "entry": 582,
+          "exit": 621
+        }
+      }
+    },
+    {
+      "minute": 47,
+      "chatCount": 600,
+      "countries": {
+        "KR": 33,
+        "JP": 27,
+        "US": 22,
+        "TH": 18
+      },
+      "avgSentiment": 0.83,
+      "viewers": 162825,
+      "viewersByCountry": {
+        "KR": 52227,
+        "JP": 39938,
+        "US": 33794,
+        "TH": 29186,
+        "CN": 7680
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2499,
+          "exit": 2047
+        },
+        "JP": {
+          "entry": 1332,
+          "exit": 1251
+        },
+        "US": {
+          "entry": 831,
+          "exit": 914
+        },
+        "TH": {
+          "entry": 1019,
+          "exit": 721
+        },
+        "CN": {
+          "entry": 169,
+          "exit": 235
+        }
+      }
+    },
+    {
+      "minute": 48,
+      "chatCount": 420,
+      "countries": {
+        "KR": 38,
+        "JP": 26,
+        "US": 20,
+        "TH": 16
+      },
+      "avgSentiment": 0.77,
+      "viewers": 148818,
+      "viewersByCountry": {
+        "KR": 52524,
+        "JP": 37934,
+        "US": 26262,
+        "TH": 26262,
+        "CN": 5836
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1272,
+          "exit": 1516
+        },
+        "JP": {
+          "entry": 1798,
+          "exit": 1280
+        },
+        "US": {
+          "entry": 637,
+          "exit": 686
+        },
+        "TH": {
+          "entry": 708,
+          "exit": 972
+        },
+        "CN": {
+          "entry": 137,
+          "exit": 231
+        }
+      }
+    },
+    {
+      "minute": 49,
+      "chatCount": 350,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 19,
+        "TH": 16
+      },
+      "avgSentiment": 0.74,
+      "viewers": 152246,
+      "viewersByCountry": {
+        "KR": 57646,
+        "JP": 39909,
+        "US": 25128,
+        "TH": 22172,
+        "CN": 7391
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1949,
+          "exit": 1517
+        },
+        "JP": {
+          "entry": 1261,
+          "exit": 1575
+        },
+        "US": {
+          "entry": 661,
+          "exit": 625
+        },
+        "TH": {
+          "entry": 532,
+          "exit": 884
+        },
+        "CN": {
+          "entry": 274,
+          "exit": 152
+        }
+      }
+    },
+    {
+      "minute": 50,
+      "chatCount": 380,
+      "countries": {
+        "KR": 39,
+        "JP": 26,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.75,
+      "viewers": 156266,
+      "viewersByCountry": {
+        "KR": 59878,
+        "JP": 37971,
+        "US": 26288,
+        "TH": 27748,
+        "CN": 4381
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2880,
+          "exit": 2094
+        },
+        "JP": {
+          "entry": 800,
+          "exit": 885
+        },
+        "US": {
+          "entry": 1060,
+          "exit": 763
+        },
+        "TH": {
+          "entry": 1241,
+          "exit": 1092
+        },
+        "CN": {
+          "entry": 130,
+          "exit": 98
+        }
+      }
+    },
+    {
+      "minute": 51,
+      "chatCount": 410,
+      "countries": {
+        "KR": 41,
+        "JP": 24,
+        "US": 17,
+        "TH": 18
+      },
+      "avgSentiment": 0.76,
+      "viewers": 144250,
+      "viewersByCountry": {
+        "KR": 58283,
+        "JP": 34970,
+        "US": 23313,
+        "TH": 23313,
+        "CN": 4371
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1990,
+          "exit": 1909
+        },
+        "JP": {
+          "entry": 1557,
+          "exit": 1280
+        },
+        "US": {
+          "entry": 1084,
+          "exit": 563
+        },
+        "TH": {
+          "entry": 844,
+          "exit": 518
+        },
+        "CN": {
+          "entry": 153,
+          "exit": 154
+        }
+      }
+    },
+    {
+      "minute": 52,
+      "chatCount": 460,
+      "countries": {
+        "KR": 37,
+        "JP": 27,
+        "US": 20,
+        "TH": 16
+      },
+      "avgSentiment": 0.78,
+      "viewers": 154640,
+      "viewersByCountry": {
+        "KR": 57217,
+        "JP": 38660,
+        "US": 29382,
+        "TH": 24742,
+        "CN": 4639
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2527,
+          "exit": 2037
+        },
+        "JP": {
+          "entry": 1085,
+          "exit": 1378
+        },
+        "US": {
+          "entry": 890,
+          "exit": 754
+        },
+        "TH": {
+          "entry": 835,
+          "exit": 647
+        },
+        "CN": {
+          "entry": 130,
+          "exit": 185
+        }
+      }
+    },
+    {
+      "minute": 53,
+      "chatCount": 550,
+      "countries": {
+        "KR": 36,
+        "JP": 26,
+        "US": 19,
+        "TH": 19
+      },
+      "avgSentiment": 0.81,
+      "viewers": 160495,
+      "viewersByCountry": {
+        "KR": 51479,
+        "JP": 40881,
+        "US": 31796,
+        "TH": 27254,
+        "CN": 9085
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1348,
+          "exit": 1671
+        },
+        "JP": {
+          "entry": 1526,
+          "exit": 916
+        },
+        "US": {
+          "entry": 1196,
+          "exit": 1107
+        },
+        "TH": {
+          "entry": 609,
+          "exit": 577
+        },
+        "CN": {
+          "entry": 206,
+          "exit": 270
+        }
+      }
+    },
+    {
+      "minute": 54,
+      "chatCount": 900,
+      "countries": {
+        "KR": 35,
+        "JP": 25,
+        "US": 20,
+        "TH": 20
+      },
+      "avgSentiment": 0.85,
+      "viewers": 176018,
+      "viewersByCountry": {
+        "KR": 62622,
+        "JP": 38927,
+        "US": 35542,
+        "TH": 32157,
+        "CN": 6770
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2136,
+          "exit": 1770
+        },
+        "JP": {
+          "entry": 1483,
+          "exit": 1364
+        },
+        "US": {
+          "entry": 1593,
+          "exit": 794
+        },
+        "TH": {
+          "entry": 954,
+          "exit": 776
+        },
+        "CN": {
+          "entry": 262,
+          "exit": 164
+        }
+      }
+    },
+    {
+      "minute": 55,
+      "chatCount": 2000,
+      "countries": {
+        "KR": 35,
+        "JP": 25,
+        "US": 20,
+        "TH": 20
+      },
+      "avgSentiment": 0.9,
+      "viewers": 192062,
+      "viewersByCountry": {
+        "KR": 64636,
+        "JP": 44322,
+        "US": 36935,
+        "TH": 38782,
+        "CN": 7387
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 7984,
+          "exit": 825
+        },
+        "JP": {
+          "entry": 5040,
+          "exit": 1121
+        },
+        "US": {
+          "entry": 3352,
+          "exit": 417
+        },
+        "TH": {
+          "entry": 4923,
+          "exit": 885
+        },
+        "CN": {
+          "entry": 881,
+          "exit": 215
+        }
+      }
+    },
+    {
+      "minute": 56,
+      "chatCount": 1050,
+      "countries": {
+        "KR": 36,
+        "JP": 26,
+        "US": 19,
+        "TH": 19
+      },
+      "avgSentiment": 0.87,
+      "viewers": 163526,
+      "viewersByCountry": {
+        "KR": 57623,
+        "JP": 37377,
+        "US": 26476,
+        "TH": 31148,
+        "CN": 10902
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 3253,
+          "exit": 3804
+        },
+        "JP": {
+          "entry": 1852,
+          "exit": 2375
+        },
+        "US": {
+          "entry": 1496,
+          "exit": 1758
+        },
+        "TH": {
+          "entry": 1719,
+          "exit": 1360
+        },
+        "CN": {
+          "entry": 361,
+          "exit": 487
+        }
+      }
+    },
+    {
+      "minute": 57,
+      "chatCount": 580,
+      "countries": {
+        "KR": 38,
+        "JP": 25,
+        "US": 20,
+        "TH": 17
+      },
+      "avgSentiment": 0.82,
+      "viewers": 141510,
+      "viewersByCountry": {
+        "KR": 49945,
+        "JP": 31909,
+        "US": 24972,
+        "TH": 23585,
+        "CN": 11099
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 1250,
+          "exit": 1764
+        },
+        "JP": {
+          "entry": 640,
+          "exit": 919
+        },
+        "US": {
+          "entry": 1227,
+          "exit": 992
+        },
+        "TH": {
+          "entry": 1114,
+          "exit": 855
+        },
+        "CN": {
+          "entry": 248,
+          "exit": 359
+        }
+      }
+    },
+    {
+      "minute": 58,
+      "chatCount": 420,
+      "countries": {
+        "KR": 40,
+        "JP": 24,
+        "US": 19,
+        "TH": 17
+      },
+      "avgSentiment": 0.78,
+      "viewers": 141660,
+      "viewersByCountry": {
+        "KR": 55553,
+        "JP": 30554,
+        "US": 23610,
+        "TH": 20832,
+        "CN": 11111
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2178,
+          "exit": 2037
+        },
+        "JP": {
+          "entry": 1497,
+          "exit": 1164
+        },
+        "US": {
+          "entry": 737,
+          "exit": 475
+        },
+        "TH": {
+          "entry": 734,
+          "exit": 507
+        },
+        "CN": {
+          "entry": 224,
+          "exit": 397
+        }
+      }
+    },
+    {
+      "minute": 59,
+      "chatCount": 350,
+      "countries": {
+        "KR": 42,
+        "JP": 23,
+        "US": 18,
+        "TH": 17
+      },
+      "avgSentiment": 0.75,
+      "viewers": 152020,
+      "viewersByCountry": {
+        "KR": 59360,
+        "JP": 36195,
+        "US": 24613,
+        "TH": 24613,
+        "CN": 7239
+      },
+      "entryExit": {
+        "KR": {
+          "entry": 2654,
+          "exit": 1226
+        },
+        "JP": {
+          "entry": 1730,
+          "exit": 818
+        },
+        "US": {
+          "entry": 1044,
+          "exit": 724
+        },
+        "TH": {
+          "entry": 740,
+          "exit": 931
+        },
+        "CN": {
+          "entry": 283,
+          "exit": 265
+        }
+      }
+    }
+  ],
+  "hotMoments": [
+    {
+      "minute": 8,
+      "label": "떡볶이 먹방",
+      "chatCount": 1500,
+      "countries": {
+        "KR": 45,
+        "JP": 20,
+        "US": 15,
+        "TH": 20
+      },
+      "sentiment": 0.85,
+      "peakViewers": 192513,
+      "viewersByCountry": {
+        "KR": 83543,
+        "JP": 32691,
+        "US": 30875,
+        "TH": 38139,
+        "CN": 7265
+      },
+      "entryRate": 12.1,
+      "exitRate": 2.1
+    },
+    {
+      "minute": 22,
+      "label": "깜짝 게스트 등장",
+      "chatCount": 2200,
+      "countries": {
+        "KR": 30,
+        "JP": 35,
+        "US": 20,
+        "TH": 15
+      },
+      "sentiment": 0.92,
+      "peakViewers": 191658,
+      "viewersByCountry": {
+        "KR": 55527,
+        "JP": 64483,
+        "US": 35824,
+        "TH": 23286,
+        "CN": 12538
+      },
+      "entryRate": 14,
+      "exitRate": 2.5
+    },
+    {
+      "minute": 35,
+      "label": "팬 사연 울컥",
+      "chatCount": 1800,
+      "countries": {
+        "KR": 40,
+        "JP": 25,
+        "US": 20,
+        "TH": 15
+      },
+      "sentiment": 0.78,
+      "peakViewers": 179179,
+      "viewersByCountry": {
+        "KR": 72736,
+        "JP": 40803,
+        "US": 31933,
+        "TH": 23063,
+        "CN": 10644
+      },
+      "entryRate": 12.6,
+      "exitRate": 1.5
+    },
+    {
+      "minute": 45,
+      "label": "신곡 최초 공개",
+      "chatCount": 2500,
+      "countries": {
+        "KR": 25,
+        "JP": 30,
+        "US": 25,
+        "TH": 20
+      },
+      "sentiment": 0.95,
+      "peakViewers": 191936,
+      "viewersByCountry": {
+        "KR": 42043,
+        "JP": 53011,
+        "US": 45699,
+        "TH": 40215,
+        "CN": 10968
+      },
+      "entryRate": 13.4,
+      "exitRate": 1.7
+    },
+    {
+      "minute": 55,
+      "label": "앵콜 무대",
+      "chatCount": 2000,
+      "countries": {
+        "KR": 35,
+        "JP": 25,
+        "US": 20,
+        "TH": 20
+      },
+      "sentiment": 0.9,
+      "peakViewers": 192062,
+      "viewersByCountry": {
+        "KR": 64636,
+        "JP": 44322,
+        "US": 36935,
+        "TH": 38782,
+        "CN": 7387
+      },
+      "entryRate": 12.6,
+      "exitRate": 2
+    }
+  ]
+}
